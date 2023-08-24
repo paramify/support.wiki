@@ -91,15 +91,18 @@ For an advanced installation of the kots cli, please refer to the [official docu
 
 ## Configuring Paramify
 ### Single Sign-On (SSO)
-#### Google
-#### Okta
-#### Microsoft
+All authentication into Paramify is passwordless. The customer must configure SSO via an identity provider (Google, Okta, Microsoft, etc.) or authenticate via a magic link sent to their email.
+
 ### SMTP
-### CloudStorage
-#### Amazon S3
-#### Cloudflare
-### HTTPS
-#### Database
-### RDS
+An SMTP configuration is required for Paramify to function properly. Paramify sends emails for authentication via magic link, as well as emails for user invitations and notifications.
+
+### Cloud Storage
+A cloud storage provider is required for Paramify to function properly. The customer must provide a bucket and accompanying endpoints.
+
+#### CDN
+AWS Cloudflare is optional and supported.
+
+### Database
+A Postgres database is required for Paramify to function properly. While Paramify supports an embedded database option, it is expected that the customer will provide an external database where snapshots and backups can be more effectively maintained.
 
 
