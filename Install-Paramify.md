@@ -1,6 +1,8 @@
 # The Paramify Platform Installer (PPI)
 The Paramify Platform Installer (PPI) is an administrative console where you can access and manage your Paramify instance. It is also where you will go to access upgrades to new Paramify releases, as well as any updates to the installer itself. The installer consists of an Application tab where you manage your application, version history, and configuration settings.
 
+<img width="1000" alt="image" src="https://github.com/paramify/support/assets/24945085/9cbf89f5-c01f-4bd3-b12d-3080c85a7078">
+
 ## TLDR;
 1. Run the intall script and wait.
 ```bash
@@ -82,14 +84,26 @@ For an advanced installation of the kots cli, please refer to the [official docu
     If the KUBECONFIG environment variable is not set you will need to add --kubeconfig /path/to/kube/config to the install command above so that it can authenticate to your cluster.
 
 3. After a few moments of initialization you are prompted for what you want the PPI Admin Console password to be.
+<img width="500" alt="image" src="https://github.com/paramify/support/assets/24945085/ecab6532-f757-4c72-95e5-6498c6bc019a">
 
-    [Insert image here]
 4. When the install is complete it automatically proxies the PPI UI to http://localhost:8800. [insert image here] In a browser window, access the PPI UI at http://localhost:8800 to begin configuring the paramify platform.
-5. Enter the password you specified during the install process. [insert image]
+5. Enter the password you specified during the install process.
+<img width="500" alt="image" src="https://github.com/paramify/support/assets/24945085/0c5e4d2f-858b-4fe6-a3db-2395cbb6bd7d">
+
 6. Next, you are prompted to upload your .yaml license file. Select or drag the file, and then click "Upload license".
+<img width="500" alt="image" src="https://github.com/paramify/support/assets/24945085/d1f97a20-5066-44c6-9616-b54bd94c4dd2">
+
 7. Finally, follow the steps for [Configuring Paramify](configuring-paramify)
 
+8. Verify the preflight checks and proceed with the installation.
+<img width="1014" alt="image" src="https://github.com/paramify/support/assets/24945085/372e23f5-2090-4425-a495-ba5e01ebe640">
+
+
 ## Configuring Paramify
+A Paramify installation can be customized to fit business needs via the provided configuration fields.
+<img width="1000" alt="image" src="https://github.com/paramify/support/assets/24945085/4fcbda42-063f-417b-bd4d-32a73dcaf31f">
+
+
 ### Single Sign-On (SSO)
 All authentication into Paramify is passwordless. The customer must configure SSO via an identity provider (Google, Okta, Microsoft, etc.) or authenticate via a magic link sent to their email.
 
