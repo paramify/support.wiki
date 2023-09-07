@@ -103,7 +103,6 @@ For an advanced installation of the kots cli, please refer to the [official docu
 A Paramify installation can be customized to fit business needs via the provided configuration fields.
 <img width="1000" alt="image" src="https://github.com/paramify/support/assets/24945085/4fcbda42-063f-417b-bd4d-32a73dcaf31f">
 
-
 ### Single Sign-On (SSO)
 All authentication into Paramify is passwordless. The customer must configure SSO via an identity provider (Google, Okta, Microsoft, etc.) or authenticate via a magic link sent to their email.
 
