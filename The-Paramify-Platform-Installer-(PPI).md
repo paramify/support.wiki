@@ -1,4 +1,4 @@
-# The Paramify Platform Installer (PPI)
+
 The Paramify Platform Installer (PPI) is an administrative console where you can access and manage your Paramify instance. It is also where you will go to access upgrades to new Paramify releases, as well as any updates to the installer itself. The installer consists of an Application tab where you manage your application, version history, and configuration settings.
 
 <img width="1000" alt="image" src="https://github.com/paramify/support/assets/24945085/9cbf89f5-c01f-4bd3-b12d-3080c85a7078">
