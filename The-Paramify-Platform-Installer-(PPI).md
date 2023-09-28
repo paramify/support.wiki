@@ -113,6 +113,11 @@ An SMTP configuration is recommended for Paramify to function properly. Paramify
 ### Cloud Storage
 A cloud storage provider is required for Paramify to function properly. The customer must provide a bucket and accompanying endpoints.
 
+Example S3 Service Account Annotations
+```
+eks.amazonaws.com/role-arn: arn:aws:iam::$account_id:role/my-role
+```
+
 #### CDN
 AWS Cloudflare is optional and supported.
 
