@@ -1,4 +1,4 @@
-# Quickstart Guide to Deploying Paramify in Embedded Cluster
+# Guide to Deploying Paramify in Embedded Cluster
 
 Paramify can be deployed in embedded cluster or "virtual appliance" mode, as an alternative to deploying into an existing Kubernetes cluster.
 
