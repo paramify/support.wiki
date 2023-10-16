@@ -29,7 +29,7 @@ To simplify creation of the infrastructure you can use the example Terraform fil
 Follow these steps to create the infrastructure:
 1. Create an AWS SSL certificate for the desired subdomain (e.g., paramify.company.com)
 2. Update and apply the terraform example (or similar):
-    - Edit the example `aws-paramify-embedded-infra.tf` file to set the variables for your environment (including the ARN to the SSL certificate)
+    - In an empty directory, save and edit the example `aws-paramify-embedded-infra.tf` file to set the variables for your environment (including the ARN to the SSL certificate)
     - Init and check the configuration:
     ```bash
     terraform init
