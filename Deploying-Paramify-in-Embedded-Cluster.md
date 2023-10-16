@@ -5,7 +5,7 @@ Paramify can be deployed in embedded cluster or "virtual appliance" mode, as an 
 The following instructions are an example of how to deploy into AWS.
 
 
-## 0. Prerequisites
+## Prerequisites
 - AWS SSO login with sufficient permissions to create resources
 - [Terraform](https://www.terraform.io/) CLI installed
 - An available subdomain planned to access the application (e.g., paramify.company.com)
