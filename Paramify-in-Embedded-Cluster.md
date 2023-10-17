@@ -65,7 +65,7 @@ Follow these steps to prepare the installer:
     ```
 3. Download and prepare the installer:
     ```bash
-    curl -sSL https://kurl.sh/paramify-secure | sudo bash
+    curl -sSL https://kurl.sh/paramify-embedded | sudo bash
     ```
     *Note: This step usually takes about 10 minutes. If there are preflight warnings then correct, if needed, and proceed (e.g., you can ignore a UTC timezone warning).* 
 4. Copy and save the output after “Installation Complete” (specifically the admin password, which is required later)
