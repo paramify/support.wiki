@@ -70,6 +70,8 @@ Follow these steps to prepare the installer:
     *Note: This step usually takes about 10 minutes. If there are preflight warnings then correct, if needed, and proceed (e.g., you can ignore a UTC timezone warning).* 
 4. Copy and save the output after “Installation Complete” (specifically the admin password, which is required later)
 
+    *Note: You can reset the admin password manually with `kubectl kots reset-password default`*
+
 
 ## 3. Deploy Paramify
 At this point the configuration and deployment will be similar to other Paramify deployment methods.
