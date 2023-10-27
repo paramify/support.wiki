@@ -84,7 +84,7 @@ At this point the configuration and deployment will be similar to other Paramify
     - For "Database" select "External Postgres"
         - As "Database Host" enter the `db_dns` from terraform output of the created RDS database.
         - Set "User" to "postgres" and "Password" to the DB password you set in the `.tf` file variable.
-        - The other settings are default (e.g., port is 5432, database is "postgres").
+        - The other settings can be left at default (e.g., port is 5432, database is "postgres").
     - "S3 Bucket" name will be the `s3_bucket` from terraform output of the created bucket
         - "S3 Region" should also match `region` from terraform output
 5. Wait for Preflight checks to complete
