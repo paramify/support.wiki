@@ -15,7 +15,7 @@ To create a Risk Solution, navigate to the Risk Solutions search page and click 
 Reviewing Risk Solutions will be a common part of your workflow. GRC professionals may not be experts in every vertical, so it's essential to involve experts from across your organization. Solutions should be marked as "reviewed" when reviewed by owners, and if a Risk Solutions changes, it will return to an "unreviewed" status.
 
 ## Mapping Risk Solutions to Controls
-Mapping Risk Solutions to control parts streamlines the management of requirment responses and reduces redundancy. To map a Risk Solution to a control, navigate to the Risk Solution detail page and click on the "Mappings" tab.
+Mapping Risk Solutions to control parts streamlines the management of requirement responses and reduces redundancy. To map a Risk Solution to a control, navigate to the Risk Solution detail page and click on the "Mappings" tab.
 
 Risk Solutions can be mapped in three ways:
 * **To a project requirement**: Risk Solutions can be mapped directly to specific requirement in a project.
