@@ -7,7 +7,7 @@ The following instructions are an example of how to deploy into AKS.
 
 ## Prerequisites
 - Azure CLI and authenticated user with sufficient permissions to create resources
-- [terraform](https://www.terraform.io/) CLI installed
+- [terraform](https://www.terraform.io/) CLI installed (if using the example .tf files)
 - [kubectl](https://kubernetes.io/docs/reference/kubectl/) CLI installed
 - A Paramify license file
 - (Recommended) An available subdomain planned to access the application (e.g., paramify.company.com)
@@ -73,6 +73,7 @@ Follow these steps to install the application using Helm:
     NAME                     TYPE           CLUSTER-IP     EXTERNAL-IP   PORT(S)         AGE
     service/paramify         LoadBalancer   10.0.43.163    10.224.0.6    443:31758/TCP   31s
     ```
-    Note the `EXTERNAL-IP` and copy that into your browser to https://<EXTERNAL-IP>.
+    Copy the `EXTERNAL-IP` and copy that into your browser to https://<EXTERNAL-IP>.
+    *Note: You can add a custom DNS domain name pointing at that EXTERNAL-IP to get a more user friendly endpoint.*
 
 Now you should be ready to access Paramify at the load balancer IP or optionally your desired domain (e.g., https://paramify.company.com) and login using one of your configured methods. Enjoy!
