@@ -59,7 +59,7 @@ Follow these steps to install the application using Helm:
     *Note: Be sure to update ADMIN_EMAIL to match the first user that will login, who can then add other users.*
 2. Authenticate to the Paramify Helm registry using your license (which can be obtained from Paramify):
     ```bash
-    helm registry login registry.paramify.com --username mike@paramify.com --password <license_id>
+    helm registry login registry.paramify.com --username user@company.com --password <license_id>
     ```
 3. Review the Helm templates and then install:
     ```bash
