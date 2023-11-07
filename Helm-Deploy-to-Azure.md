@@ -62,11 +62,11 @@ Follow these steps to install the application using Helm:
     helm registry login registry.paramify.com --username user@company.com --password <license_id>
     ```
 3. Review the Helm templates and then install:
-    If desired, use the `helm template` command to preview the resulting templates that will be applied.
+    - If desired, use the `helm template` command to preview the resulting templates that will be applied.
     ```bash
     helm template paramify oci://registry.paramify.com/paramify/helm/paramify --namespace paramify --values ./values-local.yaml
     ```
-    Then actually install the templates into your cluster:
+    - Then actually install the templates into your cluster:
     ```bash
     helm install paramify oci://registry.paramify.com/paramify/helm/paramify --namespace paramify --values ./values-local.yaml
     ```
@@ -74,12 +74,12 @@ Follow these steps to install the application using Helm:
     ```bash
     kubectl get service paramify
     ```
-    The results will look something like:
+    - The results will look something like:
     ```bash
     NAME                     TYPE           CLUSTER-IP     EXTERNAL-IP   PORT(S)         AGE
     service/paramify         LoadBalancer   10.0.43.163    10.224.0.6    443:31758/TCP   31s
     ```
-    Copy the `EXTERNAL-IP` and copy that into your browser to https://<EXTERNAL-IP>.
+    - Copy the `EXTERNAL-IP` and copy that into your browser to https://<EXTERNAL-IP>.
 
     *Note: You can add a custom DNS domain name pointing at that EXTERNAL-IP to get a more user friendly endpoint.*
 
