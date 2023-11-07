@@ -20,7 +20,7 @@ The following instructions are an example of how to deploy into AKS.
 ## 1. Create Infrastructure
 Paramify will use the following infrastructure in Azure:
 - AKS Kubernetes cluster
-- PostgreSQL database (this example using an embedded instance with persistent volume)
+- PostgreSQL database (this example uses an embedded DB container, but optionally you could use Azure Database for PostgreSQL, etc.)
 - Azure Storage account and container for images and generated documentation
 - Load balancer to access to the Paramify application
 
@@ -40,7 +40,7 @@ Follow these steps to create the infrastructure:
     ```bash
     terraform apply
     ```
-    *Note: This still will usually take a few minutes.*
+    *Note: This will usually take a few minutes.*
     - Copy the convenience output values (or run `terraform output`) that look something like:
     ``` 
     azure_container = "paramify-container"
