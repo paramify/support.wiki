@@ -4,7 +4,7 @@ Risk Solutions represent a security capability that can be mapped to many requir
 ## Overview
 Risk Solutions should be a fundamental part of your security program on Paramify. They represent a security capability that your company either currently possesses, plans to implement, or does not yet have. Importantly, Risk Solutions are framework-agnostic, meaning they are not tied to any specific security control, but can be mixed and matched to satisfy controls from many frameworks. Instead of managing thousands of controls requirements, you can manage a few hundred Risk Solutions.
 
-Paramify maintains a library of battle-tested Risk Solutions, audited and certified over and over. Depending on your license, you are welcome to use this library as-is, customize it to your needs, or write your own.
+Paramify maintains a library of battle-tested Risk Solutions, audited and certified many times over. Depending on your license, you are welcome to use this library as-is, customize it to your needs, or write your own.
 
 ## Creating a Risk Solution
 To create a Risk Solution, navigate to the Risk Solutions search page and click on the "+ Risk Solution" button. Give the Risk Solution a name and optionally a family or subfamily. The family and subfamily fields are used to group Risk Solutions together for easier searching and filtering. After saving, you will be taken to the Risk Solution detail page, where you can add additional information.
