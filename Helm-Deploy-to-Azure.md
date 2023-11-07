@@ -29,6 +29,7 @@ To simplify creation of the infrastructure you can use the example [Terraform fi
 Follow these steps to create the infrastructure:
 1. Update and apply the terraform example (or similar):
     - In an empty directory, save the example files and edit `variables.tf` to set the variables for your environment.
+
     *Note: If an AKS cluster already exists you may be able to skip the `azure-paramify-infra-prereq.tf` file.*
     - Init and check the configuration:
     ```bash
@@ -54,6 +55,7 @@ Follow these steps to create the infrastructure:
 ## 2. Helm Install
 Follow these steps to install the application using Helm:
 1. Edit `values-local.yaml` and edit the configuration according to your environment, including SMTP and DB credentials.
+
     *Note: Be sure to update ADMIN_EMAIL to match the first user that will login, who can then add other users.*
 2. Authenticate to the Paramify Helm registry using your license (which can be obtained from Paramify):
     ```bash
@@ -74,6 +76,8 @@ Follow these steps to install the application using Helm:
     service/paramify         LoadBalancer   10.0.43.163    10.224.0.6    443:31758/TCP   31s
     ```
     Copy the `EXTERNAL-IP` and copy that into your browser to https://<EXTERNAL-IP>.
+
     *Note: You can add a custom DNS domain name pointing at that EXTERNAL-IP to get a more user friendly endpoint.*
+
 
 Now you should be ready to access Paramify at the load balancer IP or optionally your desired domain (e.g., https://paramify.company.com) and login using one of your configured methods. Enjoy!
