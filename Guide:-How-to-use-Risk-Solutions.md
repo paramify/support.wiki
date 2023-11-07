@@ -10,14 +10,14 @@ Paramify maintains a library of battle-tested Risk Solutions, audited and certif
 To create a Risk Solution, navigate to the Risk Solutions search page and click on the "+ Risk Solution" button. Give the Risk Solution a name and optionally a family or subfamily. The family and subfamily fields are used to group Risk Solutions together for easier searching and filtering. After saving, you will be taken to the Risk Solution detail page, where you can add additional information.
 
 * **Narrative**: The narrative is a brief, one-to-two-sentence statement explaining the capability. It should mention elements (using the "@") from your element library. It can also take advantage of dynamic template tags (using "#") to automatically populate information unique to a project. Each narrative is associated with a specific responsible role, tasked with making the narrative "true".
-* **Implementation Status**: This field indicates whether the Risk Solution is currently in operation, planned for implementation, not implemented, or not applicable for some reason. For certain statuses, remarks are required to explain the status.
-* **Main Component**: Within OSCAL documents, security capabilies are associated with a main component. By tying each Risk Solutions to a main component, you can establish grounds for inheriting capabilities from existing authorizations.
+* **Implementation Status**: This field indicates whether the Risk Solution is currently in operation, planned for implementation, not implemented, or not applicable for some reason. Remarks or target dates may be required.
+* **Main Component**: This field helps you associate components to a set of capabilities. If left blank, it is assumed that the capability is inherent to the overall system.
 
 ## Reviewing a Risk Solution
 Reviewing Risk Solutions will be a common part of your workflow. GRC professionals may not be experts in every vertical, so it's essential to involve experts from across your organization. Solutions should be marked as "reviewed" when reviewed by owners, and if a Risk Solutions changes, it will return to an "unreviewed" status.
 
 ## Mapping Risk Solutions to Controls
-Mapping Risk Solutions to control parts streamlines the management of requirment responses and reduces redundancy. To map a Risk Solution to a control, navigate to the Risk Solution detail page and click on the "Mappings" tab.
+Mapping Risk Solutions to control parts streamlines the management of requirement responses and reduces redundancy. To map a Risk Solution to a control, navigate to the Risk Solution detail page and click on the "Mappings" tab.
 
 Risk Solutions can be mapped in three ways:
 * **To a project requirement**: Risk Solutions can be mapped directly to specific requirement in a project.
