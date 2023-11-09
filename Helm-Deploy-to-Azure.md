@@ -81,7 +81,7 @@ Follow these steps to install the application using Helm:
     ```
     - Copy the `EXTERNAL-IP` and paste that into your browser to https://&lt;EXTERNAL-IP&gt;.
 
-    *Note: You can add a custom DNS domain name pointing at that EXTERNAL-IP to get a more user friendly endpoint. Otherwise you may see an error in the browser about the SSL cert, which you'll have to accept to access the app.*
+    *Note: You can add a custom DNS domain name pointing at that EXTERNAL-IP to get a more user friendly endpoint. It's then recommended to generate an associated SSL cert to use. Otherwise you may see an error in the browser about the SSL cert, which you'll have to accept to access the app.*
 
 
 Now you should be ready to access Paramify at the load balancer IP or optionally your desired domain (e.g., https://paramify.company.com) and login using one of your configured methods. Enjoy!
