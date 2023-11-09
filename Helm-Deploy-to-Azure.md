@@ -79,7 +79,7 @@ Follow these steps to install the application using Helm:
     NAME                     TYPE           CLUSTER-IP     EXTERNAL-IP   PORT(S)         AGE
     service/paramify         LoadBalancer   10.0.43.163    10.224.0.6    443:31758/TCP   31s
     ```
-    - Copy the `EXTERNAL-IP` and copy that into your browser to https://&lt;EXTERNAL-IP&gt;.
+    - Copy the `EXTERNAL-IP` and paste that into your browser to https://&lt;EXTERNAL-IP&gt;.
 
     *Note: You can add a custom DNS domain name pointing at that EXTERNAL-IP to get a more user friendly endpoint. Otherwise you may see an error in the browser about the SSL cert, which you'll have to accept to access the app.*
 
