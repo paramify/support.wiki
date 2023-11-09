@@ -72,7 +72,7 @@ Follow these steps to install the application using Helm:
     ```
 4. If you used the default `LoadBalancer` option you should do the following to identify the IP to connect to:
     ```bash
-    kubectl get service paramify
+    kubectl get service paramify -n paramify
     ```
     - The results will look something like:
     ```bash
