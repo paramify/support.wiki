@@ -9,7 +9,7 @@ The following instructions are an example of how to deploy into AKS.
 - Azure CLI and authenticated user with sufficient permissions to create resources
 - [terraform](https://www.terraform.io/) CLI installed (if using the example .tf files)
 - [kubectl](https://kubernetes.io/docs/reference/kubectl/) CLI installed
-- A Paramify license file
+- A Paramify license (user and credential for Helm registry login)
 - (Recommended) An available subdomain planned to access the application (e.g., paramify.company.com)
 - (Recommended) Credentials for an SMTP server to send email
 - (Recommended) Access to configure Okta or Google Cloud Console for SSO
@@ -72,16 +72,16 @@ Follow these steps to install the application using Helm:
     ```
 4. If you used the default `LoadBalancer` option you should do the following to identify the IP to connect to:
     ```bash
-    kubectl get service paramify
+    kubectl get service paramify -n paramify
     ```
     - The results will look something like:
     ```bash
     NAME                     TYPE           CLUSTER-IP     EXTERNAL-IP   PORT(S)         AGE
     service/paramify         LoadBalancer   10.0.43.163    10.224.0.6    443:31758/TCP   31s
     ```
-    - Copy the `EXTERNAL-IP` and copy that into your browser to https://<EXTERNAL-IP>.
+    - Copy the `EXTERNAL-IP` and paste that into your browser to https://&lt;EXTERNAL-IP&gt;.
 
-    *Note: You can add a custom DNS domain name pointing at that EXTERNAL-IP to get a more user friendly endpoint.*
+    *Note: You can add a custom DNS domain name pointing at that EXTERNAL-IP to get a more user friendly endpoint. It's then recommended to generate an associated SSL cert to use. Otherwise you may see an error in the browser about the SSL cert, which you'll have to accept to access the app.*
 
 
 Now you should be ready to access Paramify at the load balancer IP or optionally your desired domain (e.g., https://paramify.company.com) and login using one of your configured methods. Enjoy!
