@@ -17,15 +17,15 @@ If you're unable to find what you're looking for, please reach out to support@pa
 - [Install as Virtual Appliance](Paramify-in-Embedded-Cluster)
 
 **User Guides**
-- [How to use Risk Solutions](How-to-use-Risk-Solutions)
-- [How to migrate from FedRAMP Rev4 to Rev5](Migrate-from-FedRAMP-Rev4-to-Rev5)
-- [How to conduct a Risk Solutions Review](Conduct-a-review)
+- [How to add attachments](Including-attachments-and-backmatter)
+- [How to add front-matter and diagrams](Add-front-matter-and-diagrams)
+- [How to conduct a Risk Solutions review](Conduct-a-review)
 - [How to create a new project](Create-a-new-project)
 - [How to create an OSCAL based SSP](Create-an-OSCAL-based-SSP)
-- [How to add front-matter and Diagrams](Add-front-matter-and-diagrams)
-- [How to add attachments](Including-attachments-and-backmatter)
-- [How to leverage inheritance](Leveraging-inheritance)
 - [How to determine security objectives](Determine-security-objectives)
+- [How to leverage inheritance](Leveraging-inheritance)
+- [How to migrate from FedRAMP Rev4 to Rev5](Migrate-from-FedRAMP-Rev4-to-Rev5)
+- [How to use Risk Solutions](How-to-use-Risk-Solutions)
 <!-- - [How to import an existing SSP](Import-an-existing-SSP.md) -->
 
 
