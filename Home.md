@@ -4,7 +4,7 @@ Paramify is a flexible security and compliance platform where teams can quickly 
 
 To us, Paramify is easy and simple to use, but to be fair, we've been at this for a while 😅. We want you to be highly successful using the platform, so we've created this wiki to help you get started as fast as possible.
 
-If you're unable to find what you're looking for, please reach out to support@paramify.com, and we would be happy to help. 
+If you're unable to find what you're looking for, please reach out to support@paramify.com, and we would be so happy to help. 
 
 **Seriously, we love hearing from our customers.**
 
