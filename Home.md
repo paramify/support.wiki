@@ -9,7 +9,7 @@ If you're unable to find what you're looking for, please reach out to support@pa
 **Seriously, we love hearing from our customers.**
 
 **Getting started**
-- [Getting started with Paramify](Getting-started-with-Paramify.md)
+- [Getting started with Paramify](./Getting-started-with-Paramify.md)
 
 **Installation**
 - [Install with The Paramify Platform Installer](The-Paramify-Platform-Installer.md)
