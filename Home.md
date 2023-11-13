@@ -1,19 +1,20 @@
 Welcome to Paramify's Support Wiki!
+
 Paramify is a flexible security and compliance platform where teams can quickly organize their security strategy and automate compliance deliverables.
 
 To us, Paramify is easy and simple to use, but to be fair, we've been at this for a while 😅. We want you to be successful using the platform, so we've created this wiki to help you get started as fast as possible.
 
 If you're unable to find what you're looking for, please reach out to support@paramify.com, and we would be happy to help. Seriously, we love hearing from our customers.
 
-Getting started
+**Getting started**
 - [Getting started with Paramify](Getting-started-with-Paramify.md)
 
-Installation
+**Installation**
 - [Install with The Paramify Platform Installer](The-Paramify-Platform-Installer.md)
 - [Install with Helm](Helm-Deploy-to-Azure.md)
 - [Install as Virtual Appliance](Paramify-in-Embedded-Cluster.md)
 
-User Guides
+**User Guides**
 - [How to use Risk Solutions](How-to-use-Risk-Solutions.md)
 - [How to migrate from FedRAMP Rev4 to Rev5](Migrate-from-FedRAMP-Rev4-to-Rev5.md)
 - [How to conduct a Risk Solutions Review](Conduct-a-review.md)
