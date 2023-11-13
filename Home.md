@@ -12,7 +12,7 @@ If you're unable to find what you're looking for, please reach out to support@pa
 - [Getting started with Paramify](Getting-started-with-Paramify)
 
 **Installation**
-- [Install with The Paramify Platform Installer](The-Paramify-Platform-Installer)
+- [Install with The Paramify Platform Installer](The-Paramify-Platform-Installer-(PPI))
 - [Install with Helm](Helm-Deploy-to-Azure)
 - [Install as Virtual Appliance](Paramify-in-Embedded-Cluster)
 
