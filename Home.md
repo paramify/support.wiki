@@ -6,7 +6,7 @@ To us, Paramify is easy and simple to use, but to be fair, we've been at this fo
 
 If you're unable to find what you're looking for, please reach out to support@paramify.com, and we would be so happy to help. **Seriously, we love hearing from our customers.**
 
----
+### Contents
 
 **Getting started**
 - [Getting started with Paramify](Getting-started-with-Paramify)
