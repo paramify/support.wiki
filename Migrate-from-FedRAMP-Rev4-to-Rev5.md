@@ -1,4 +1,3 @@
-# Migrate from FedRAMP Rev4 to Rev5
 Transition to Rev5 in seconds
 
 ## Overview

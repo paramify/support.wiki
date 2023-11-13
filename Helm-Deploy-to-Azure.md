@@ -1,5 +1,3 @@
-# Guide to Deploying Paramify into AKS using Helm
-
 Paramify can be deployed using Helm into an Azure AKS cluster, leveraging Workload Identity (attached to a ServiceAccount) for permissions to read/write from Azure Storage.
 
 The following instructions are an example of how to deploy into AKS.

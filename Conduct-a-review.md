@@ -1,4 +1,3 @@
-# Risk Solution Reviews
 Ensure all changes to your Risk Solutions are reviewed.
 
 ## Overview

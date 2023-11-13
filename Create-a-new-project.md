@@ -1,4 +1,3 @@
-# Create a Project
 Create a project to start automating compliance documentation.
 
 ## Overview

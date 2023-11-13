@@ -1,4 +1,3 @@
-# Adding Front Matter and Diagrams
 Front matter is a combination of text, tables, and diagrams describing the system.
 
 ## Overview

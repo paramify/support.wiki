@@ -1,4 +1,4 @@
-# Including Attachments
+Reference your supporting documentation
 
 ## Overview
 Each Paramify project has a required set of attachment that need to be included with the SSP. Paramify provides a place for you to specify the **filenames** of these attachments. Currently, Paramify does not allow you to manage these attachments within Paramify. If this is functionality would be important to you, please let us know at support@paramify.com. 

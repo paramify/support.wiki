@@ -1,4 +1,3 @@
-# Generating an OSCAL-based System Security Plan (SSP)
 Leverage the power of machine-readable compliance documentation with OSCAL.
 
 ## Overview

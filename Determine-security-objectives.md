@@ -1,4 +1,3 @@
-# Setting Security Objectives
 Determine the nature of your data and what level of protection it requires.
 
 ## Overview

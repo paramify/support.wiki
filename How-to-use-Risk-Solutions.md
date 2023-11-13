@@ -1,4 +1,3 @@
-# Risk Solutions
 Risk Solutions are a key aspect of your security program, representing capabilities that can be mapped to various requirements.
 
 ## Overview
