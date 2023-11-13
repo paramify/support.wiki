@@ -9,23 +9,23 @@ If you're unable to find what you're looking for, please reach out to support@pa
 **Seriously, we love hearing from our customers.**
 
 **Getting started**
-- [Getting started with Paramify](./Getting-started-with-Paramify)
+- [Getting started with Paramify](Getting-started-with-Paramify)
 
 **Installation**
-- [Install with The Paramify Platform Installer](The-Paramify-Platform-Installer.md)
-- [Install with Helm](Helm-Deploy-to-Azure.md)
-- [Install as Virtual Appliance](Paramify-in-Embedded-Cluster.md)
+- [Install with The Paramify Platform Installer](The-Paramify-Platform-Installer)
+- [Install with Helm](Helm-Deploy-to-Azure)
+- [Install as Virtual Appliance](Paramify-in-Embedded-Cluster)
 
 **User Guides**
-- [How to use Risk Solutions](How-to-use-Risk-Solutions.md)
-- [How to migrate from FedRAMP Rev4 to Rev5](Migrate-from-FedRAMP-Rev4-to-Rev5.md)
-- [How to conduct a Risk Solutions Review](Conduct-a-review.md)
-- [How to create a new project](Create-a-new-project.md)
-- [How to create an OSCAL based SSP](Create-an-OSCAL-based-SSP.md)
-- [How to add front-matter and Diagrams](Add-front-matter-and-diagrams.md)
-- [How to add attachments](Including-attachments-and-backmatter.md)
-- [How to leverage inheritance](Leveraging-inheritance.md)
-- [How to determine security objectives](Determine-security-objectives.md)
+- [How to use Risk Solutions](How-to-use-Risk-Solutions)
+- [How to migrate from FedRAMP Rev4 to Rev5](Migrate-from-FedRAMP-Rev4-to-Rev5)
+- [How to conduct a Risk Solutions Review](Conduct-a-review)
+- [How to create a new project](Create-a-new-project)
+- [How to create an OSCAL based SSP](Create-an-OSCAL-based-SSP)
+- [How to add front-matter and Diagrams](Add-front-matter-and-diagrams)
+- [How to add attachments](Including-attachments-and-backmatter)
+- [How to leverage inheritance](Leveraging-inheritance)
+- [How to determine security objectives](Determine-security-objectives)
 <!-- - [How to import an existing SSP](Import-an-existing-SSP.md) -->
 
 
