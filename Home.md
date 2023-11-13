@@ -24,7 +24,7 @@ If you're unable to find what you're looking for, please reach out to support@pa
 - [How to leverage inheritance](Leveraging-inheritance)
 - [How to migrate from FedRAMP Rev4 to Rev5](Migrate-from-FedRAMP-Rev4-to-Rev5)
 - [How to use Risk Solutions](How-to-use-Risk-Solutions)
-<!-- - [How to import an existing SSP](Import-an-existing-SSP.md) -->
+<!-- - [How to import an existing SSP](Import-an-existing-SSP) -->
 
 
 
