@@ -1,6 +1,6 @@
 ## Cloud or On-Prem?
 
-Paramify is available as a cloud-based SaaS solution or can be deployed into an on-premises environment. For ease of management it's recommended to use the Paramify SaaS environment, unless you have FedRAMP data which needs to stay in boundary in your environment. Paramify intends to get our SaaS environment FedRAMP certified to also support this use case in the future.
+Paramify is available as a cloud-based SaaS solution or can be deployed into an on-premises environment. For ease of management it's recommended to use the Paramify SaaS environment, unless you have FedRAMP data which needs to stay in boundary in your environment. In the future, Paramify intends to offer a FedRAMP certified SaaS environment to support all customers.
 
 
 ## On-Prem Deployment Options
