@@ -21,8 +21,8 @@ Kubernetes provides a scalable and highly resilient infrastructure for running a
 
 If you want to deploy Paramify into an existing Kubernetes cluster you can use either the Paramify Platform Installer GUI or Helm CLI.
 
-* The Paramify Platform Installer is a GUI-based admin console which supports easy configuration and lifecycle management, including deploying and upgrading the Paramify application. See [Paramify Platform Installer](The-Paramify-Platform-Installer-(PPI)) for details on how to setup the GUI and then deploy Paramify.
-* Helm is a commonly used CLI method of configuring and installing an application into a Kubernetes cluster. See [Helm Deploy to Azure](Helm-Deploy-to-Azure) for an example of creating an AKS cluster with Terraform and deploying Paramify via Helm.
+* The **Paramify Platform Installer** is a GUI-based admin console which supports easy configuration and lifecycle management, including deploying and upgrading the Paramify application. See [Paramify Platform Installer](The-Paramify-Platform-Installer-(PPI)) for details on how to setup the GUI and then deploy Paramify.
+* **Helm** is a commonly used CLI method of configuring and installing an application into a Kubernetes cluster. See [Helm Deploy to Azure](Helm-Deploy-to-Azure) for an example of creating an AKS cluster with Terraform and deploying Paramify via Helm.
 
 ### Embedded Cluster
 An embedded cluster is a single-node solution which can be more easily managed, but is not as resilient or scalable as a full Kubernetes cluster.
