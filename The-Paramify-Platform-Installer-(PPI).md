@@ -116,6 +116,11 @@ Example S3 Service Account Annotations
 ```
 eks.amazonaws.com/role-arn: arn:aws:iam::$account_id:role/my-role
 ```
+Example Azure Workload Identity Service Account Annotations
+```
+azure.workload.identity/client-id: <client_id>
+```
+
 #### CDN
 AWS Cloudflare is optional and supported.
 
