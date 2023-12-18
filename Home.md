@@ -1,5 +1,7 @@
 ## Welcome to Paramify's Support Wiki!
 
+This wiki is now archived. Please visit https://docs.paramify.com to see the most up-to-date docs.
+
 Paramify is a flexible security and compliance platform where teams can quickly organize their security strategy and automate compliance deliverables.
 
 To us, Paramify is easy and simple to use, but to be fair, we've been at this for a while 😅. We want you to be highly successful using the platform, so we've created this wiki to help you get started as fast as possible.
